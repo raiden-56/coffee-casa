@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-pages/
 *.tsbuildinfo
 
 # secrets and local data
@@ -14,3 +15,6 @@ scratch/
 
 .DS_Store
 Thumbs.db
+
+# local editor / agent settings
+.claude/

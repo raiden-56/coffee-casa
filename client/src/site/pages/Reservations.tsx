@@ -11,6 +11,7 @@ import { api, ApiError, errorMessage } from '@/lib/api';
 import type { DayAvailability, PublicReservation, ReservationStatus } from '@/lib/types';
 import { formatDate, formatPhone, formatTime, telHref } from '@/lib/format';
 import { useSite } from '../hooks/data';
+import { PREVIEW } from '@/lib/preview';
 import { Seo } from '../components/Seo';
 import { PageHeader } from '../components/PageHeader';
 import { PageState } from '../components/PageState';
@@ -59,7 +60,9 @@ export default function Reservations() {
             ))}
           </div>
           <div className="mt-10">
-            {tab === 'book' ? (
+            {PREVIEW ? (
+              <Closed phone={site.data.business.phone} preview />
+            ) : tab === 'book' ? (
               site.data.reservations.enabled ? (
                 <BookingFlow maxParty={site.data.reservations.maxPartySize} maxDays={site.data.reservations.maxAdvanceDays} phone={site.data.business.phone} onManage={() => setTab('manage')} />
               ) : (
@@ -75,11 +78,11 @@ export default function Reservations() {
   );
 }
 
-function Closed({ phone }: { phone: string }) {
+function Closed({ phone, preview }: { phone: string; preview?: boolean }) {
   return (
     <div className="max-w-xl rounded-[2px] bg-cream p-8 sm:p-12">
-      <h2 className="display-md">Online booking is paused.</h2>
-      <p className="lede mt-4">Please call us and we’ll do our best to find you a table.</p>
+      <h2 className="display-md">{preview ? 'Online booking isn’t on this preview.' : 'Online booking is paused.'}</h2>
+      <p className="lede mt-4">{preview ? 'This is a preview of the new website. Please call us to book a table.' : 'Please call us and we’ll do our best to find you a table.'}</p>
       <a href={telHref(phone)} className="btn btn-dark mt-8"><Phone size={16} /> {formatPhone(phone)}</a>
     </div>
   );

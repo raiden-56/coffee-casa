@@ -6,6 +6,7 @@ import { Check, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { api, ApiError, errorMessage } from '@/lib/api';
 import { formatPhone, fullAddress, telHref, waHref } from '@/lib/format';
 import { useSite } from '../hooks/data';
+import { PREVIEW } from '@/lib/preview';
 import { Seo } from '../components/Seo';
 import { PageHeader } from '../components/PageHeader';
 import { PageState } from '../components/PageState';
@@ -70,7 +71,12 @@ export default function Contact() {
           </ul>
 
           <div className="lg:col-span-7">
-            {send.isSuccess ? (
+            {PREVIEW ? (
+              <div className="rounded-[2px] bg-cream p-8 sm:p-12">
+                <h2 className="font-display text-3xl">Send us a message</h2>
+                <p className="lede mt-4">This is a preview of the new website, so the message form is switched off. Please call, WhatsApp or visit us using the details here.</p>
+              </div>
+            ) : send.isSuccess ? (
               <div className="grid min-h-full place-items-center rounded-[2px] bg-cream p-10 text-center" role="status">
                 <div>
                   <span className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-caramel text-paper"><Check /></span>

@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { useSite } from '../hooks/data';
 import { formatPhone, formatTime, fullAddress, telHref, WEEKDAYS } from '@/lib/format';
 import { NAV } from './Header';
+import { asset } from '@/lib/preview';
 
 const SOCIAL_LABELS: Record<string, string> = {
   instagram: 'Instagram',
@@ -36,7 +37,7 @@ export function Footer() {
         <div className="grid gap-8 py-10 sm:grid-cols-2 sm:gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3" aria-label="Coffee Casa — home">
-              <img src="/logo-160.png" alt="" width={48} height={50} loading="lazy" className="h-12 w-12" />
+              <img src={asset('/logo-160.png')} alt="" width={48} height={50} loading="lazy" className="h-12 w-12" />
               <span className="font-display text-2xl">
                 Coffee <em className="text-caramel">Casa</em>
               </span>

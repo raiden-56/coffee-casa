@@ -1,3 +1,5 @@
+import { PREVIEW, PREVIEW_MESSAGE, SNAPSHOT, asset } from './preview';
+
 export class ApiError extends Error {
   constructor(
     public status: number,
@@ -12,6 +14,15 @@ type Opts = Omit<RequestInit, 'body'> & { body?: unknown; query?: Record<string,
 
 export async function api<T>(path: string, opts: Opts = {}): Promise<T> {
   const { body, query, headers, ...rest } = opts;
+  if (PREVIEW) {
+    const p = path.replace(/^\/api/, '');
+    if ((!rest.method || rest.method === 'GET') && (SNAPSHOT as readonly string[]).includes(p)) {
+      const res = await fetch(asset(`data${p}.json`));
+      if (!res.ok) throw new ApiError(res.status, `Request failed (${res.status})`);
+      return (await res.json()) as T;
+    }
+    throw new ApiError(503, PREVIEW_MESSAGE);
+  }
   let url = path.startsWith('/api') ? path : `/api${path}`;
   if (query) {
     const qs = new URLSearchParams();

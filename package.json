@@ -11,7 +11,8 @@
     "db:setup": "npm run db:setup -w server",
     "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
     "build": "npm run build -w server && npm run build -w client",
-    "start": "npm run start -w server"
+    "start": "npm run start -w server",
+    "build:pages": "node scripts/build-pages.mjs"
   },
   "devDependencies": {
     "concurrently": "^10.1.0"

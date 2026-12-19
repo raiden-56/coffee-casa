@@ -6,6 +6,7 @@ import { Header } from './Header';
 import { Footer } from './Footer';
 import { SmoothScroll, useLenis } from './SmoothScroll';
 import { MobileActionBar } from './MobileActionBar';
+import { asset } from '@/lib/preview';
 
 function ScrollToTop() {
   const { pathname, search, hash } = useLocation();
@@ -24,7 +25,7 @@ function ScrollToTop() {
 function PageFallback() {
   return (
     <div className="grid min-h-svh place-items-center bg-espresso" aria-busy="true" aria-label="Loading">
-      <img src="/logo-160.png" alt="" width={64} height={66} className="h-16 w-16 animate-pulse" />
+      <img src={asset('/logo-160.png')} alt="" width={64} height={66} className="h-16 w-16 animate-pulse" />
     </div>
   );
 }

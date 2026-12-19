@@ -6,6 +6,8 @@ import path from 'node:path';
 const api = 'http://localhost:4000';
 
 export default defineConfig({
+  // GitHub Pages serves the preview from /<repo>/; everywhere else the site lives at /
+  base: process.env.VITE_BASE || '/',
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src') } },
   server: {

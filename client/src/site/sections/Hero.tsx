@@ -9,6 +9,7 @@ import { hasWebGL } from '../hooks/useMedia';
 import { useMenu } from '../hooks/data';
 import { formatPrice } from '@/lib/format';
 import type { SiteData } from '@/lib/types';
+import { asset } from '@/lib/preview';
 
 const HeroScene = lazy(() => import('../three/HeroScene'));
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -197,7 +198,7 @@ function Seal({ text, spin }: { text: string; spin: boolean }) {
           <textPath href="#seal-path" textLength="280" lengthAdjust="spacingAndGlyphs">{text + text}</textPath>
         </text>
       </svg>
-      <img src="/logo-160.png" alt="" width={44} height={46} className="relative h-10 w-10 lg:h-11 lg:w-11" />
+      <img src={asset('/logo-160.png')} alt="" width={44} height={46} className="relative h-10 w-10 lg:h-11 lg:w-11" />
     </div>
   );
 }
