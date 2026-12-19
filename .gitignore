@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# secrets and local data
+.env
+.env.*
+!.env.example
+server/uploads/
+server/src/generated/
+
+# throwaway helpers
+scratch/
+
+.DS_Store
+Thumbs.db

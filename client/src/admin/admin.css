@@ -1,0 +1,10 @@
+/* Admin portal: Cormorant is reserved for page titles (h1). Section and dialog headings use Manrope.
+   Scoped to body.cc-admin so portalled dialogs are covered too; layered so utilities still win. */
+@layer base {
+  body.cc-admin h2,
+  body.cc-admin h3,
+  body.cc-admin h4 {
+    font-family: var(--font-sans);
+    letter-spacing: normal;
+  }
+}

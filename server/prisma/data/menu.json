@@ -1,0 +1,1164 @@
+[
+ {
+  "category": "Coffee",
+  "name": "Espresso",
+  "price": 170,
+  "type": "Veg",
+  "desc": "Pure decoction"
+ },
+ {
+  "category": "Coffee",
+  "name": "Americano",
+  "price": 199,
+  "type": "Veg",
+  "desc": "Black coffee"
+ },
+ {
+  "category": "Coffee",
+  "name": "Cappuccino",
+  "price": 209,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Latte",
+  "price": 229,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Mocha",
+  "price": 249,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Cortado",
+  "price": 219,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Macchiato",
+  "price": 209,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Affogato",
+  "price": 259,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Irish Black Coffee",
+  "price": 259,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Filter Coffee (light/medium/dark)",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Whip Cream",
+  "price": 50,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Coffee",
+  "name": "Cinnamon Mocha",
+  "price": 289,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Iced Americano",
+  "price": 209,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Iced Latte",
+  "price": 219,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Iced Mocha",
+  "price": 249,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Irish Coffee (Iced)",
+  "price": 219,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Cafe Frappe",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Vanilla Frappe",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Cold Coffee",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Cold Coffee",
+  "name": "Oreo Latte",
+  "price": 219,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Ginger Tea",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Tea",
+  "price": 79,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Lemon Mint Tea",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Green Tea",
+  "price": 99,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Peached Iced Tea",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Elachi Tea",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Lemon Iced Tea",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Black Tea",
+  "price": 59,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Blue Tea",
+  "price": 149,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Milk",
+  "price": 49,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Tea",
+  "name": "Masala Tea",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Strawberry & Oats Smoothie",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Watermelon Smoothie",
+  "price": 159,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Chocolate Smoothie",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Mix Fruit Juice",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Pineapple Juice",
+  "price": 119,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Lemon Soda",
+  "price": 124,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Lemon Juice",
+  "price": 119,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Hot Chocolate",
+  "price": 210,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Dry Fruit Milk Shake",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Brownie Shake",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Avocado Shake",
+  "price": 229,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Pineapple Smoothie",
+  "price": 149,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Oreo Milk Shake",
+  "price": 149,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Vanilla Milkshake",
+  "price": 159,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Juices & Shakes",
+  "name": "Banana Almond Smoothie",
+  "price": 139,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Virgin Mojito",
+  "price": 159,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Blueberry Mojito",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Green Apple Mojito",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Strawberry Mojito",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Passion Fruit Mojito",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mojito",
+  "name": "Blue Ocean Mojito",
+  "price": 189,
+  "type": "Veg",
+  "desc": "Made with butterfly pea flower"
+ },
+ {
+  "category": "Breakfast",
+  "name": "Mix Fruit Bowl",
+  "price": 129,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "English Breakfast",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": "Chicken Sausage, baked bean, sauteed mushrooms, tomatoes, eggs and bread"
+ },
+ {
+  "category": "Breakfast",
+  "name": "American Breakfast",
+  "price": 309,
+  "type": "Non-Veg",
+  "desc": "Pancake, Bacon, 2 eggs, chicken sausage, hasbrown potato"
+ },
+ {
+  "category": "Breakfast",
+  "name": "Mexican Breakfast",
+  "price": 319,
+  "type": "Non-Veg",
+  "desc": "Mexican omelette, Sausage, baked beans, Salsa, Avocado, bread"
+ },
+ {
+  "category": "Breakfast",
+  "name": "Avocado Toast",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "Sausage (Full)",
+  "price": 110,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "French Toast",
+  "price": 269,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "Special Fruit Bowl",
+  "price": 159,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "Bread & Butter",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "Bacon",
+  "price": 109,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Breakfast",
+  "name": "Avocado",
+  "price": 59,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Boiled Egg (2 Nos.)",
+  "price": 99,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Sunny Side Up",
+  "price": 119,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Poached Egg",
+  "price": 112,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Scrambled Egg",
+  "price": 112,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Fluffy Egg Omelette",
+  "price": 119,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Masala Omelette",
+  "price": 129,
+  "type": "Egg",
+  "desc": "Egg Preparation"
+ },
+ {
+  "category": "Eggs",
+  "name": "Baked Omelette",
+  "price": 179,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Eggs",
+  "name": "Cheese Omelette",
+  "price": 159,
+  "type": "Egg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Cottage Cheese Steak",
+  "price": 479,
+  "type": "Veg",
+  "desc": "Veg Preparation"
+ },
+ {
+  "category": "Mains",
+  "name": "Herb Rice With Mushroom Sauce",
+  "price": 299,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Mexican Veggie Rice Bowl",
+  "price": 349,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Asian Spices Rice Bowl",
+  "price": 319,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Grilled Chicken",
+  "price": 319,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Chicken Stroganoff",
+  "price": 399,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Grilled Fish",
+  "price": 359,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Prawn Curry Rice Bowl",
+  "price": 369,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Asian Rice Bowl Non Veg",
+  "price": 359,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Thai Green Curry Bowl",
+  "price": 249,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Thai Green Curry Rice Non-veg",
+  "price": 274,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Thai Red Curry Rice Bowl Veg",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Mains",
+  "name": "Thai Red Curry Rice Bowl Non-Veg",
+  "price": 294,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Classic Fries",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Peri Peri Fries",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Garlic Bread",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Cheese Garlic Bread",
+  "price": 207,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Chicken Loaded Fries",
+  "price": 199,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Chicken Bruschetta",
+  "price": 239,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Chicken Strips",
+  "price": 209,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Peri Peri Wings",
+  "price": 219,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Honey Chilli Wings",
+  "price": 249,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Barbeque Wings",
+  "price": 269,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Peri Peri Fish Finger",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Butter Garlic Prawns",
+  "price": 359,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Hummus Pita Bread",
+  "price": 249,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Hummus Chicken Pita Bread",
+  "price": 279,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Basil Paneer",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Basil Chicken",
+  "price": 289,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Basil Prawns",
+  "price": 329,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Cheesy Corn Potato",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Korean Garlic Chicken",
+  "price": 269,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Classic Nachos",
+  "price": 259,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Chicken Nachos",
+  "price": 249,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Peri Peri Sweet Potato Fries",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Smiley Fries",
+  "price": 119,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Korean Garlic Chicken Wings",
+  "price": 219,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Basil Chicken Wings",
+  "price": 249,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Chicken Skewer",
+  "price": 199,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Starters",
+  "name": "Masala Cheese Fries",
+  "price": 189,
+  "type": "Veg",
+  "desc": "Casa special"
+ },
+ {
+  "category": "Starters",
+  "name": "Paneer Skewer",
+  "price": 179,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Sandwich",
+  "name": "Egg Cheese Sandwich",
+  "price": 189,
+  "type": "Egg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Chicken Sandwich",
+  "price": 219,
+  "type": "Non-Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Veg Sandwich",
+  "price": 149,
+  "type": "Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Grilled Chicken Cheese Sandwich",
+  "price": 329,
+  "type": "Non-Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Avocado Chicken Sandwich",
+  "price": 289,
+  "type": "Non-Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Casa Signature Chicken Sandwich",
+  "price": 249,
+  "type": "Non-Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Casa Signature Veg Sandwich",
+  "price": 169,
+  "type": "Veg",
+  "desc": "Multigrain Bread"
+ },
+ {
+  "category": "Sandwich",
+  "name": "Multigrain Coleslaw Sandwich",
+  "price": 99,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Sandwich",
+  "name": "Paneer Sandwich",
+  "price": 159,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Sandwich",
+  "name": "Jumbo Veg Sandwich",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Sandwich",
+  "name": "Paneer Jumbo Sandwich",
+  "price": 229,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Snacks",
+  "name": "Bun Maska",
+  "price": 89,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Snacks",
+  "name": "Butter Biscuit",
+  "price": 10,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Snacks",
+  "name": "Cookies Box",
+  "price": 63,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pizza",
+  "name": "Italian Margherita Pizza",
+  "price": 299,
+  "type": "Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Farmhouse Pizza",
+  "price": 349,
+  "type": "Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Mushroom Chilli Pizza",
+  "price": 329,
+  "type": "Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Peri Peri Chicken Pizza",
+  "price": 349,
+  "type": "Non-Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Barbeque Chicken Pizza",
+  "price": 399,
+  "type": "Non-Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Italian Pepperoni Pizza",
+  "price": 369,
+  "type": "Non-Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Barbeque + Farmhouse Pizza",
+  "price": 349,
+  "type": "Non-Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "4 Cheese Pizza",
+  "price": 399,
+  "type": "Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Peri Peri Cottage Cheese Pizza",
+  "price": 367,
+  "type": "Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Uovo Pizza",
+  "price": 369,
+  "type": "Egg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pizza",
+  "name": "Peri Peri Chicken + Cottage Cheese Pizza",
+  "price": 359,
+  "type": "Non-Veg",
+  "desc": "12 inch"
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Arrabbiata",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Fettuccine Alfredo",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Mac N Cheese",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Creamy Mushroom",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Rosa",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Spaghetti Aglio Olio",
+  "price": 279,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Arrabbiata (Chicken)",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Fettuccine Alfredo (Chicken)",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Mac N Cheese (Chicken)",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Creamy Mushroom (Chicken)",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Penne Rosa (Chicken)",
+  "price": 349,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Pesto Pasta (Chicken)",
+  "price": 319,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Pesto Pasta",
+  "price": 289,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Ocean Pasta",
+  "price": 289,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Pasta",
+  "name": "Ocean Pasta (Chicken)",
+  "price": 299,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Burger",
+  "name": "Crispy Chicken Burger",
+  "price": 229,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Burger",
+  "name": "Chicken Burger",
+  "price": 219,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Burger",
+  "name": "Veg Burger",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Burger",
+  "name": "Paneer Burger",
+  "price": 199,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Salad",
+  "name": "Caesar Salad (Chicken)",
+  "price": 249,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Salad",
+  "name": "Balsamic Chicken Salad",
+  "price": 259,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Salad",
+  "name": "Avocado Prawns Salad",
+  "price": 319,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Salad",
+  "name": "Avocado Chicken Salad",
+  "price": 269,
+  "type": "Non-Veg",
+  "desc": ""
+ },
+ {
+  "category": "Salad",
+  "name": "Caesar Salad (Veg)",
+  "price": 219,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Dessert",
+  "name": "Brownie With Ice Cream",
+  "price": 269,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Dessert",
+  "name": "Tiramisu",
+  "price": 269,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Dessert",
+  "name": "Brownie",
+  "price": 189,
+  "type": "Veg",
+  "desc": ""
+ },
+ {
+  "category": "Dessert",
+  "name": "Vanilla Ice Cream",
+  "price": 109,
+  "type": "Veg",
+  "desc": "3 scoops"
+ },
+ {
+  "category": "Dessert",
+  "name": "Classic Kunafa",
+  "price": 299,
+  "type": "Veg",
+  "desc": ""
+ }
+]

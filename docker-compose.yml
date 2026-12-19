@@ -1,0 +1,24 @@
+# PostgreSQL for staging/production-like runs.
+# Local development does not need this: `npm run db:local` starts Prisma's local Postgres.
+#
+#   docker compose up -d
+#   DATABASE_URL=postgres://coffeecasa:<POSTGRES_PASSWORD>@localhost:5432/coffeecasa
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: coffeecasa
+      POSTGRES_DB: coffeecasa
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in your shell or a .env file next to this compose file}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U coffeecasa"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:
