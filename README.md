@@ -140,3 +140,13 @@ Serve it over HTTPS behind a reverse proxy; the session cookie is `Secure` in pr
 - Replace the Unsplash placeholder photos with real café, food and interior photos.
 - The featured dishes and "Casa Special" tags are an initial pick; adjust them in the menu.
 - Review the reservation rules and the Privacy / Terms pages (have them checked legally).
+
+## GitHub Pages preview
+
+A static preview of the public site is published at https://raiden-56.github.io/coffee-casa/ from the `gh-pages` branch.
+GitHub Pages can't run the server or database, so in the preview the menu, content and gallery come from a snapshot,
+and bookings, the contact form and the admin portal are switched off with a note to call the café.
+
+To refresh it after changing the menu or content: run the app locally (`npm run dev`), then `npm run build:pages`,
+and push the contents of `client/dist-pages` to the `gh-pages` branch.
+The full site, including the admin portal, needs a Node host with PostgreSQL (see Production above).
